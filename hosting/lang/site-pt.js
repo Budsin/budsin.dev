@@ -157,7 +157,7 @@ export default {
   "s155": "Se você tiver dúvidas, preocupações ou solicitações relacionadas a esta política de privacidade ou ao tratamento dos seus dados pessoais, não hesite em nos contatar:",
   "s156": "Por meio da nossa <a href=\"/contacto\">página de contato</a>",
   "s157": "Por e-mail: budsinjys@gmail.com",
-  "s158": "Última atualização: 20 de novembro de 2026",
+  "s158": "Última atualização: 2 de dezembro de 2026",
   "s159": "Termos de Serviço",
   "s160": "Política de Privacidade · Budsin",
   "s161": "Política de Privacidade da Budsin — Como coletamos, usamos e protegemos seus dados em nossos aplicativos e sites.",
@@ -247,5 +247,13 @@ export default {
   "s327": "<strong>Pagamentos (Budsin Pro):</strong> o PayPal processa os pagamentos; não vemos nem guardamos os dados do seu cartão. Guardamos o estado da assinatura e os identificadores necessários para vinculá-la à sua conta.",
   "s329": "<strong>Cloudflare:</strong> Rede de distribuição e segurança, incluindo ferramentas de detecção de material de abuso sexual infantil.",
   "s330": "<strong>PayPal:</strong> Processamento dos pagamentos do Budsin Pro.",
-  "s331": "<strong>Excluir sua conta do chat:</strong> você mesmo pode fazer isso no menu do seu perfil, em “Excluir minha conta do chat”. Seu perfil (nome, avatar ou foto e e-mail), mensagens, imagens, notas de voz e stickers, amigos e bloqueios, e seu lugar nos grupos de turma são apagados imediatamente. Só se mantém o que estiver em uma denúncia aberta, até ser analisada, e uma sanção ativa não é apagada dessa forma. Sua conta Google não é alterada."
+  "s331": "<strong>Excluir sua conta do chat:</strong> você mesmo pode fazer isso no menu do seu perfil, em “Excluir minha conta do chat”. Seu perfil (nome, avatar ou foto e e-mail), mensagens, imagens, notas de voz e stickers, amigos e bloqueios, e seu lugar nos grupos de turma são apagados imediatamente. Só se mantém o que estiver em uma denúncia aberta, até ser analisada, e uma sanção ativa não é apagada dessa forma. Sua conta Google não é alterada.",
+  "s332": "2.5. Ticha (app Android)",
+  "s333": "O Ticha é uma ferramenta de apoio para pessoas com tricotilomania e outros comportamentos repetitivos focados no corpo. O que você registra nele (a intensidade do impulso, se você resistiu, o gatilho que escolher e a data e hora) é informação sobre a sua saúde, por isso a tratamos com cuidado especial:",
+  "s334": "<strong>Tudo fica no seu telefone:</strong> seus registros são guardados apenas no armazenamento privado do app. Não os enviamos a nenhum servidor nem os compartilhamos com ninguém.",
+  "s335": "<strong>Sem internet, contas nem terceiros:</strong> o Ticha não solicita permissão de internet, não tem contas, anúncios nem análise de uso, e não inclui serviços de terceiros que coletem dados. Diferente do descrito na seção 2.2 para outros apps, ele nem sequer coleta dados de uso anônimos. Se uma versão futura mudar isso, atualizaremos esta seção.",
+  "s336": "<strong>Sem backups:</strong> o Ticha desativa os backups automáticos do Android, então seus registros não são copiados para a nuvem do Google nem passam para outro telefone. Se você trocar de telefone ou desinstalar o app, os registros não são transferidos.",
+  "s337": "<strong>Apagar seus dados:</strong> você pode apagar tudo em “About” → “Delete all my data” (em espanhol: “Acerca de” → “Borrar todos mis datos”), ou desinstalando o app. Não conseguimos recuperar o que você apagar, porque nunca o recebemos.",
+  "s338": "<strong>E-mail e links:</strong> os botões de política, termos e feedback abrem o seu navegador ou o seu app de e-mail. Se você nos escrever por “Send feedback”, recebemos a sua mensagem e o endereço de onde você a envia, com o que você incluir.",
+  "s339": "<strong>Não é um serviço médico:</strong> o Ticha é uma ferramenta de apoio. Ele não diagnostica, não trata e não substitui um profissional de saúde."
 };

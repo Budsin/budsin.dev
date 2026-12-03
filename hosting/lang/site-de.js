@@ -157,7 +157,7 @@ export default {
   "s155": "Wenn du Fragen, Bedenken oder Anliegen zu dieser Datenschutzerklärung oder zur Verarbeitung deiner personenbezogenen Daten hast, zögere nicht, uns zu kontaktieren:",
   "s156": "Über unsere <a href=\"/contacto\">Kontaktseite</a>",
   "s157": "Per E-Mail: budsinjys@gmail.com",
-  "s158": "Letzte Aktualisierung: 20. November 2026",
+  "s158": "Letzte Aktualisierung: 2. Dezember 2026",
   "s159": "Nutzungsbedingungen",
   "s160": "Datenschutzerklärung · Budsin",
   "s161": "Datenschutzerklärung von Budsin — Wie wir deine Daten in unseren Apps und Websites erheben, verwenden und schützen.",
@@ -247,5 +247,13 @@ export default {
   "s327": "<strong>Zahlungen (Budsin Pro):</strong> PayPal wickelt die Zahlungen ab; wir sehen oder speichern deine Kartendaten nicht. Wir speichern den Abonnementstatus und die zur Verknüpfung mit deinem Konto nötigen Kennungen.",
   "s329": "<strong>Cloudflare:</strong> Auslieferungsnetzwerk und Sicherheit, einschließlich Werkzeugen zur Erkennung von Material über sexuellen Kindesmissbrauch.",
   "s330": "<strong>PayPal:</strong> Abwicklung der Budsin-Pro-Zahlungen.",
-  "s331": "<strong>Chat-Konto löschen:</strong> du kannst das selbst im Profilmenü unter „Mein Chat-Konto löschen“ tun. Dein Profil (Name, Avatar oder Foto und E-Mail), deine Nachrichten, Bilder, Sprachnachrichten und Sticker, deine Freunde und Blockierungen sowie dein Platz in Klassengruppen werden sofort gelöscht. Nur was Teil einer offenen Meldung ist, bleibt bis zur Prüfung erhalten, und eine aktive Sanktion wird auf diese Weise nicht gelöscht. Dein Google-Konto bleibt unberührt."
+  "s331": "<strong>Chat-Konto löschen:</strong> du kannst das selbst im Profilmenü unter „Mein Chat-Konto löschen“ tun. Dein Profil (Name, Avatar oder Foto und E-Mail), deine Nachrichten, Bilder, Sprachnachrichten und Sticker, deine Freunde und Blockierungen sowie dein Platz in Klassengruppen werden sofort gelöscht. Nur was Teil einer offenen Meldung ist, bleibt bis zur Prüfung erhalten, und eine aktive Sanktion wird auf diese Weise nicht gelöscht. Dein Google-Konto bleibt unberührt.",
+  "s332": "2.5. Ticha (Android-App)",
+  "s333": "Ticha ist ein Unterstützungswerkzeug für Menschen mit Trichotillomanie und anderen körperbezogenen repetitiven Verhaltensweisen. Was du darin erfasst (die Stärke des Drangs, ob du ihm widerstanden hast, den Auslöser, den du auswählst, sowie Datum und Uhrzeit), sind Informationen über deine Gesundheit; deshalb gehen wir damit besonders sorgfältig um:",
+  "s334": "<strong>Alles bleibt auf deinem Handy:</strong> Deine Einträge werden nur im privaten Speicher der App abgelegt. Wir laden sie auf keinen Server hoch und geben sie an niemanden weiter.",
+  "s335": "<strong>Kein Internet, keine Konten, keine Dritten:</strong> Ticha fordert keine Internetberechtigung an, hat keine Konten, Werbung oder Analysen und enthält keine Drittanbieter-Dienste, die Daten erheben. Anders als in Abschnitt 2.2 für andere Apps beschrieben, erhebt sie nicht einmal anonyme Nutzungsdaten. Sollte eine künftige Version dies ändern, aktualisieren wir diesen Abschnitt.",
+  "s336": "<strong>Keine Backups:</strong> Ticha deaktiviert die automatischen Android-Backups, deine Einträge werden also weder in die Google-Cloud kopiert noch auf ein anderes Handy übertragen. Wenn du das Handy wechselst oder die App deinstallierst, werden die Einträge nicht übernommen.",
+  "s337": "<strong>Deine Daten löschen:</strong> Du kannst alles unter „About“ → „Delete all my data“ löschen (auf Spanisch: „Acerca de“ → „Borrar todos mis datos“) oder indem du die App deinstallierst. Was du löschst, können wir nicht wiederherstellen, weil wir es nie erhalten.",
+  "s338": "<strong>E-Mail und Links:</strong> Die Schaltflächen für Datenschutz, Nutzungsbedingungen und Feedback öffnen deinen Browser oder deine E-Mail-App. Wenn du uns über „Send feedback“ schreibst, erhalten wir deine Nachricht und die Adresse, von der du sie sendest, samt allem, was du hinzufügst.",
+  "s339": "<strong>Kein medizinischer Dienst:</strong> Ticha ist ein Unterstützungswerkzeug. Sie stellt keine Diagnosen, behandelt nicht und ersetzt keine medizinische Fachperson."
 };

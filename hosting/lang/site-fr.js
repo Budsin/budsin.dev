@@ -157,7 +157,7 @@ export default {
   "s155": "Si vous avez des questions, des préoccupations ou des demandes concernant cette politique de confidentialité ou le traitement de vos données personnelles, n'hésitez pas à nous contacter :",
   "s156": "Via notre <a href=\"/contacto\">page de contact</a>",
   "s157": "Par e-mail : budsinjys@gmail.com",
-  "s158": "Dernière mise à jour : 20 novembre 2026",
+  "s158": "Dernière mise à jour : 2 décembre 2026",
   "s159": "Conditions d'utilisation",
   "s160": "Politique de confidentialité · Budsin",
   "s161": "Politique de confidentialité de Budsin — Comment nous collectons, utilisons et protégeons vos données dans nos applications et sites web.",
@@ -247,5 +247,13 @@ export default {
   "s327": "<strong>Paiements (Budsin Pro) :</strong> PayPal traite les paiements ; nous ne voyons ni ne conservons les données de votre carte. Nous conservons l'état de l'abonnement et les identifiants nécessaires pour le lier à votre compte.",
   "s329": "<strong>Cloudflare :</strong> Réseau de diffusion et sécurité, y compris des outils de détection de contenus d'abus sexuels sur des enfants.",
   "s330": "<strong>PayPal :</strong> Traitement des paiements de Budsin Pro.",
-  "s331": "<strong>Supprimer votre compte du chat :</strong> vous pouvez le faire vous-même depuis le menu de votre profil, via « Supprimer mon compte du chat ». Votre profil (nom, avatar ou photo et e-mail), vos messages, images, messages vocaux et stickers, vos amis et blocages, et votre place dans les groupes de classe sont effacés immédiatement. Seul ce qui fait l'objet d'un signalement ouvert est conservé, jusqu'à son examen, et une sanction active n'est pas effacée ainsi. Votre compte Google n'est pas modifié."
+  "s331": "<strong>Supprimer votre compte du chat :</strong> vous pouvez le faire vous-même depuis le menu de votre profil, via « Supprimer mon compte du chat ». Votre profil (nom, avatar ou photo et e-mail), vos messages, images, messages vocaux et stickers, vos amis et blocages, et votre place dans les groupes de classe sont effacés immédiatement. Seul ce qui fait l'objet d'un signalement ouvert est conservé, jusqu'à son examen, et une sanction active n'est pas effacée ainsi. Votre compte Google n'est pas modifié.",
+  "s332": "2.5. Ticha (application Android)",
+  "s333": "Ticha est un outil de soutien pour les personnes atteintes de trichotillomanie et d’autres comportements répétitifs centrés sur le corps. Ce que vous y enregistrez (l’intensité de l’envie, si vous y avez résisté, le déclencheur que vous choisissez, ainsi que la date et l’heure) est une information relative à votre santé ; nous la traitons donc avec un soin particulier :",
+  "s334": "<strong>Tout reste sur votre téléphone :</strong> vos enregistrements sont stockés uniquement dans l’espace privé de l’application. Nous ne les envoyons à aucun serveur et ne les partageons avec personne.",
+  "s335": "<strong>Pas d’internet, de comptes ni de tiers :</strong> Ticha ne demande pas la permission d’accéder à internet, n’a ni comptes, ni publicités, ni outils d’analyse, et n’intègre aucun service tiers qui collecte des données. Contrairement à ce que décrit la section 2.2 pour d’autres applications, elle ne collecte même pas de données d’utilisation anonymes. Si une version future modifiait cela, nous mettrions à jour cette section.",
+  "s336": "<strong>Pas de sauvegardes :</strong> Ticha désactive les sauvegardes automatiques d’Android : vos enregistrements ne sont pas copiés dans le cloud de Google ni transférés vers un autre téléphone. Si vous changez de téléphone ou désinstallez l’application, vos enregistrements ne sont pas transférés.",
+  "s337": "<strong>Supprimer vos données :</strong> vous pouvez tout effacer depuis « About » → « Delete all my data » (en espagnol : « Acerca de » → « Borrar todos mis datos »), ou en désinstallant l’application. Nous ne pouvons pas récupérer ce que vous supprimez, car nous ne le recevons jamais.",
+  "s338": "<strong>E-mail et liens :</strong> les boutons de politique, de conditions et d’avis ouvrent votre navigateur ou votre application de messagerie. Si vous nous écrivez via « Send feedback », nous recevons votre message et l’adresse depuis laquelle vous l’envoyez, avec ce que vous y ajoutez.",
+  "s339": "<strong>Pas un service médical :</strong> Ticha est un outil de soutien. Elle ne pose pas de diagnostic, ne soigne pas et ne remplace pas un professionnel de santé."
 };

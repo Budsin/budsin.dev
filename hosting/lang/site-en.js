@@ -157,7 +157,7 @@ export default {
   "s155": "If you have questions, concerns or requests related to this privacy policy or the processing of your personal data, do not hesitate to contact us:",
   "s156": "Through our <a href=\"/contacto\">contact page</a>",
   "s157": "By email: budsinjys@gmail.com",
-  "s158": "Last updated: November 20, 2026",
+  "s158": "Last updated: December 2, 2026",
   "s159": "Terms of Service",
   "s160": "Privacy Policy · Budsin",
   "s161": "Budsin Privacy Policy — How we collect, use and protect your data in our apps and websites.",
@@ -247,5 +247,13 @@ export default {
   "s327": "<strong>Payments (Budsin Pro):</strong> PayPal processes payments; we do not see or store your card data. We store the subscription status and the identifiers needed to link it to your account.",
   "s329": "<strong>Cloudflare:</strong> Delivery network and security, including child sexual abuse material detection tools.",
   "s330": "<strong>PayPal:</strong> Processing of Budsin Pro payments.",
-  "s331": "<strong>Deleting your chat account:</strong> you can do it yourself from your profile menu, under “Delete my chat account”. Your profile (name, avatar or photo and email), messages, images, voice notes and stickers, friends and blocks, and your place in class groups are erased immediately. Only what is part of an open report is kept, until it is reviewed, and an active sanction is not erased this way. Your Google account is not touched."
+  "s331": "<strong>Deleting your chat account:</strong> you can do it yourself from your profile menu, under “Delete my chat account”. Your profile (name, avatar or photo and email), messages, images, voice notes and stickers, friends and blocks, and your place in class groups are erased immediately. Only what is part of an open report is kept, until it is reviewed, and an active sanction is not erased this way. Your Google account is not touched.",
+  "s332": "2.5. Ticha (Android app)",
+  "s333": "Ticha is a support tool for people with trichotillomania and other body-focused repetitive behaviors. What you log in it (the strength of an urge, whether you resisted it, the trigger you pick and the date and time) is information about your health, so we handle it with special care:",
+  "s334": "<strong>Everything stays on your phone:</strong> your logs are stored only in the app's private storage. We don't upload them to any server or share them with anyone.",
+  "s335": "<strong>No internet, accounts or third parties:</strong> Ticha does not request internet permission, has no accounts, ads or analytics, and includes no third-party services that collect data. Unlike what section 2.2 describes for other apps, it does not even collect anonymous usage data. If a future version changed this, we will update this section.",
+  "s336": "<strong>No backups:</strong> Ticha turns off Android's automatic backups, so your logs are not copied to Google's cloud or moved to another phone. If you change phones or uninstall the app, your logs do not transfer.",
+  "s337": "<strong>Deleting your data:</strong> you can erase everything from “About” → “Delete all my data”, or by uninstalling the app. We cannot recover anything you delete, because we never receive it.",
+  "s338": "<strong>Email and links:</strong> the privacy, terms and feedback buttons open your browser or your email app. If you write to us from “Send feedback”, we receive your message and the address you send it from, along with whatever you include.",
+  "s339": "<strong>Not a medical service:</strong> Ticha is a support tool. It does not diagnose, treat or replace a health professional."
 };
